@@ -278,7 +278,7 @@ export function VideoReel() {
           </h2>
           <p className="section-lede">
             A couple of our favourite clips, saved here so we can relive the
-            laughter whenever we need it. Tap a film to roll the tape — the music
+            laughter whenever we need it. Tap a film to roll the tape, the music
             takes a little bow while it plays.
           </p>
         </Reveal>

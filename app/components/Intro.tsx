@@ -117,10 +117,6 @@ export function Intro({ onOpen, onExited }: IntroProps) {
           <span>{leaving ? "Unwrapping the magic…" : "Tap to open your gift"}</span>
           <IconSparkle width={15} height={15} />
         </button>
-
-        <p className="intro__note">
-          <span aria-hidden="true">♪</span> Best experienced with sound on
-        </p>
       </div>
     </div>
   );

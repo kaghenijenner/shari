@@ -77,7 +77,7 @@ export function Hero() {
 
           <p className="hero__lede hero-anim hero-anim--4">
             To the woman who puts so much love into celebrating everyone else&rsquo;s
-            birthday — and always orders my drink whenever we&rsquo;re out. May this
+            birthday and always orders my drink whenever we&rsquo;re out. May this
             year be your brightest, boldest, most beautiful chapter yet.
           </p>
 

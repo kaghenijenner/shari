@@ -88,7 +88,7 @@ export function WishCake() {
             Close your eyes and make a <em>wish</em>.
           </h2>
           <p className="section-lede wish__lede">
-            Three little flames, one big dream. Tap each candle to blow it out —
+            Three little flames, one big dream. Tap each candle to blow it out,
             then watch the magic do its thing.
           </p>
         </Reveal>
@@ -180,7 +180,7 @@ export function WishCake() {
                 </span>
                 <p>
                   <strong>{remaining}</strong>{" "}
-                  {remaining === 1 ? "candle" : "candles"} still glowing — tap a flame
+                  {remaining === 1 ? "candle" : "candles"} still glowing, tap a flame
                   to blow it out.
                 </p>
               </div>

@@ -78,7 +78,7 @@ export function Letter() {
           </h2>
           <p className="section-lede">
             There&rsquo;s something tucked inside this envelope, sealed with wax and
-            written just for you. Go on — open it.
+            written just for you. Go on, open it.
           </p>
         </Reveal>
 
@@ -149,13 +149,13 @@ export function Letter() {
                 <p className="letter-paper__text">
                   Happy birthday to the woman who makes everyone else&rsquo;s birthday
                   feel like a big deal. I&rsquo;ve seen how much thought, effort and
-                  love you pour into celebrating the people around you — and every
+                  love you pour into celebrating the people around you and every
                   time we&rsquo;re out, you always end up ordering a drink for me.
                   It&rsquo;s such a small thing, but it&rsquo;s so perfectly you:
                   thoughtful, generous, and always looking out for everyone else.
                 </p>
                 <p className="letter-paper__text">
-                  Today is your turn. So here&rsquo;s to you, Sharifa — may this new
+                  Today is your turn. So here&rsquo;s to you, Sharifa - may this new
                   year spoil you the way you spoil everyone else, with a thousand
                   reasons to smile, adventures worth retelling, and every dream
                   you&rsquo;ve been quietly wishing for finding its way to you.

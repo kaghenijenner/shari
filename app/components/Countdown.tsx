@@ -88,7 +88,7 @@ export function Countdown() {
 
   const label =
     state && state.days === 0
-      ? "Almost time — counting down to December 24"
+      ? "Almost time - counting down to December 24"
       : "Counting down to December 24";
 
   return (
