@@ -36,13 +36,13 @@ const greatVibes = localFont({
 
 const title = "Happy Birthday, Sharifa | December 24";
 const description =
-  "A candle-lit birthday celebration from Maxim for Sharifa — favourite memories, film reels, a birthday wish, and a letter sealed with love. Happy birthday, Sharifa!";
+  "A candle-lit birthday celebration from Maxim for Sharifa, favourite memories, film reels, a birthday wish, and a letter sealed with love. Happy birthday, Sharifa!";
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const socialImage = {
   url: "/og-image.jpg",
   width: 1200,
   height: 630,
-  alt: "Happy Birthday, Sharifa — December 24",
+  alt: "Happy Birthday, Sharifa - December 24",
 };
 
 export const metadata: Metadata = {
