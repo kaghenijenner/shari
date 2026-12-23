@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { Suspense } from "react";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const manrope = localFont({
@@ -88,7 +91,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${manrope.variable} ${playfair.variable} ${greatVibes.variable}`}
     >
-      <body>{children}</body>
+      <body>
+        {children}
+        {/* Vercel's analytics scripts only exist on Vercel deployments. */}
+        {process.env.VERCEL ? (
+          <>
+            <Suspense fallback={null}>
+              <Analytics />
+            </Suspense>
+            <Suspense fallback={null}>
+              <SpeedInsights />
+            </Suspense>
+          </>
+        ) : null}
+      </body>
     </html>
   );
 }

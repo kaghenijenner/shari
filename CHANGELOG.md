@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Reduced-motion support, visible focus states, keyboard navigation, and screen-reader announcements for key interactions.
 - Self-hosted Playfair Display, Manrope, and Great Vibes fonts, updated page metadata, and a custom birthday favicon.
 - A custom 1200×630 social share image and Open Graph/Twitter metadata for link previews.
+- Vercel Web Analytics and Speed Insights on Vercel deployments, wrapped in Suspense so the site stays statically prerendered under Cache Components.
 
 ### Changed
 

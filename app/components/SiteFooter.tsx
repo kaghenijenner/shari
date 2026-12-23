@@ -50,7 +50,7 @@ export function SiteFooter({ onReplay }: { onReplay: () => void }) {
     const url = window.location.href;
     const shareData = {
       title: "Happy Birthday, Sharifa!",
-      text: "Come celebrate Sharifa's birthday — December 24 ✨",
+      text: "Come celebrate Sharifa's birthday - December 24 ✨",
       url,
     };
 
