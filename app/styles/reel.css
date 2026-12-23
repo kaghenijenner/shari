@@ -1,0 +1,491 @@
+/* ============================================================
+   Film reel — swipeable portrait video cards
+   ============================================================ */
+
+.reel {
+  position: relative;
+  overflow: clip;
+  padding-top: clamp(5.5rem, 10vw, 9rem);
+  padding-bottom: clamp(5.5rem, 10vw, 9rem);
+  background: radial-gradient(90% 55% at 10% 6%, rgba(246, 198, 111, 0.1) 0%, transparent 60%),
+    radial-gradient(85% 55% at 94% 94%, rgba(255, 108, 146, 0.14) 0%, transparent 62%),
+    linear-gradient(180deg, #14050e 0%, #200918 42%, #190612 100%);
+}
+
+.reel__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.reel__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.reel__glow--one {
+  top: -8%;
+  left: -10%;
+  width: 40vw;
+  max-width: 480px;
+  aspect-ratio: 1;
+  background: rgba(246, 198, 111, 0.18);
+}
+
+.reel__glow--two {
+  right: -12%;
+  bottom: -10%;
+  width: 44vw;
+  max-width: 540px;
+  aspect-ratio: 1;
+  background: rgba(255, 90, 140, 0.2);
+}
+
+.reel__filmstrip {
+  position: absolute;
+  top: 50%;
+  left: -10%;
+  width: 120%;
+  height: 54px;
+  transform: translateY(-50%) rotate(-7deg);
+  background: repeating-linear-gradient(
+      90deg,
+      rgba(246, 198, 111, 0.11) 0 26px,
+      transparent 26px 54px
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 246, 234, 0.05) 0 14px,
+      transparent 14px 40px,
+      rgba(255, 246, 234, 0.05) 40px 54px
+    );
+  opacity: 0.55;
+  mask-image: linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent);
+}
+
+.reel__grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(232px, 76%);
+  gap: 0.95rem;
+  margin: 0 -1.15rem;
+  padding: 0.3rem 1.15rem 1.1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1.15rem;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.reel__grid::-webkit-scrollbar {
+  display: none;
+}
+
+.reel-card-wrap {
+  scroll-snap-align: center;
+  min-width: 0;
+}
+
+.reel-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.reel-card__frame {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 246, 234, 0.13);
+  background: #2c0e20;
+  box-shadow: 0 24px 52px rgba(3, 1, 2, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transform: translateZ(0);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s var(--ease-spring);
+}
+
+.reel-card.is-playing .reel-card__frame {
+  border-color: rgba(246, 198, 111, 0.56);
+  box-shadow: 0 28px 62px rgba(3, 1, 2, 0.62), 0 0 0 1px rgba(246, 198, 111, 0.2),
+    0 0 46px rgba(246, 198, 111, 0.16);
+}
+
+.reel-card__poster,
+.reel-card__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.reel-card__poster {
+  background-size: cover;
+  background-position: center;
+  background-color: #3a142c;
+  transition: transform 1.2s var(--ease-out), filter 0.5s ease;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+.reel-card__video {
+  z-index: 1;
+  background: #12040c;
+  animation: reel-video-in 0.5s ease both;
+}
+
+.reel-card__shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 3, 8, 0.5) 0%,
+    rgba(10, 3, 8, 0.02) 24%,
+    rgba(10, 3, 8, 0) 52%,
+    rgba(10, 3, 8, 0.62) 86%,
+    rgba(9, 2, 7, 0.9) 100%
+  );
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.reel-card.is-playing .reel-card__shade {
+  opacity: 0.55;
+}
+
+.reel-card__badge {
+  position: absolute;
+  top: 0.8rem;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 246, 234, 0.16);
+  background: rgba(14, 4, 10, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff6ea;
+  font-size: 0.54rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.reel-card__badge--duration {
+  left: 0.8rem;
+}
+
+.reel-card__badge--duration svg {
+  color: var(--gold);
+}
+
+.reel-card__badge--status {
+  right: 0.8rem;
+  color: var(--wine-950);
+  border-color: transparent;
+  background: linear-gradient(135deg, #ffe9b8, var(--gold));
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: opacity 0.35s ease, transform 0.35s var(--ease-spring);
+}
+
+.reel-card.is-playing .reel-card__badge--status {
+  opacity: 1;
+  transform: none;
+}
+
+.reel-card__eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 10px;
+}
+
+.reel-card__eq i {
+  display: block;
+  width: 2px;
+  height: 4px;
+  border-radius: 2px;
+  background: currentColor;
+  animation: reel-eq 0.8s ease-in-out infinite;
+}
+
+.reel-card__eq i:nth-child(2) {
+  animation-delay: -0.3s;
+  animation-duration: 0.66s;
+}
+
+.reel-card__eq i:nth-child(3) {
+  animation-delay: -0.5s;
+  animation-duration: 0.9s;
+}
+
+.reel-card__eq i:nth-child(4) {
+  animation-delay: -0.14s;
+  animation-duration: 0.72s;
+}
+
+@keyframes reel-eq {
+  0%,
+  100% {
+    height: 3px;
+  }
+  50% {
+    height: 10px;
+  }
+}
+
+.reel-card__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 1px solid rgba(255, 246, 234, 0.38);
+  background: linear-gradient(145deg, rgba(255, 237, 199, 0.96), rgba(246, 198, 111, 0.94));
+  color: var(--wine-950);
+  box-shadow: 0 16px 38px rgba(5, 1, 4, 0.45), 0 0 0 7px rgba(255, 246, 234, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition: opacity 0.35s ease, transform 0.4s var(--ease-spring), box-shadow 0.35s ease;
+}
+
+.reel-card__play svg {
+  position: relative;
+  z-index: 1;
+}
+
+.reel-card:not(.is-playing) .reel-card__play svg {
+  margin-left: 3px;
+}
+
+.reel-card__play:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+  box-shadow: 0 20px 44px rgba(5, 1, 4, 0.5), 0 0 0 9px rgba(255, 246, 234, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.reel-card__play:active {
+  transform: translate(-50%, -50%) scale(0.94);
+}
+
+.reel-card__play:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.reel-card.is-playing .reel-card__play {
+  width: 56px;
+  height: 56px;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.8);
+  pointer-events: none;
+}
+
+.reel-card__play-ring {
+  position: absolute;
+  inset: -9px;
+  border-radius: 50%;
+  border: 1px solid rgba(246, 198, 111, 0.58);
+  animation: reel-ring 2.4s ease-out infinite;
+  pointer-events: none;
+}
+
+.reel-card.is-playing .reel-card__play-ring {
+  animation: none;
+  opacity: 0;
+}
+
+@keyframes reel-ring {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.8;
+  }
+  70%,
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+.reel-card__hint {
+  position: absolute;
+  left: 50%;
+  bottom: 1rem;
+  z-index: 4;
+  transform: translateX(-50%);
+  padding: 0.34rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(14, 4, 10, 0.52);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: rgba(255, 246, 234, 0.86);
+  font-size: 0.54rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.reel-card.is-playing .reel-card__hint {
+  opacity: 0;
+}
+
+.reel-card__progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  height: 4px;
+  background: rgba(255, 246, 234, 0.14);
+  pointer-events: none;
+}
+
+.reel-card__progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--rose) 0%, var(--gold) 70%, #fff1c9 100%);
+  transition: transform 0.2s linear;
+}
+
+.reel-card__meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.95rem 0.35rem 0;
+}
+
+.reel-card__num {
+  flex: none;
+  padding-top: 0.2rem;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  color: var(--gold);
+}
+
+.reel-card__title {
+  font-size: clamp(1.16rem, 1.9vw, 1.42rem);
+  font-weight: 500;
+  line-height: 1.16;
+  color: var(--cream);
+}
+
+.reel-card__subtitle {
+  margin-top: 0.28rem;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: rgba(255, 246, 234, 0.58);
+  text-wrap: pretty;
+}
+
+.reel__hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: clamp(1.2rem, 2.4vw, 2rem);
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgba(255, 246, 234, 0.42);
+}
+
+.reel__hint svg {
+  flex: none;
+  color: var(--gold);
+}
+
+@keyframes reel-video-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (hover: hover) {
+  .reel-card__frame:hover .reel-card__poster {
+    transform: scale(1.045);
+  }
+
+  .reel-card.is-playing .reel-card__frame:hover .reel-card__poster {
+    transform: none;
+  }
+}
+
+@media (min-width: 760px) {
+  .reel__grid {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.2rem, 2.2vw, 1.9rem);
+    width: min(100%, 780px);
+    margin: 0 auto;
+    padding: 0.3rem 0 1rem;
+    overflow: visible;
+  }
+
+  .reel-card__frame {
+    border-radius: 28px;
+  }
+
+  .reel-card__meta {
+    padding-top: 1.05rem;
+  }
+}
+
+@media (max-width: 599px) {
+  .section-head + .reel__grid {
+    margin-top: 0.4rem;
+  }
+
+  .reel-card__play {
+    width: 66px;
+    height: 66px;
+  }
+
+  .reel__hint {
+    margin-top: 0.9rem;
+    font-size: 0.5rem;
+    letter-spacing: 0.13em;
+    gap: 0.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reel-card__video,
+  .reel-card__poster,
+  .reel-card__play,
+  .reel-card__play-ring,
+  .reel-card__eq i {
+    animation: none !important;
+    transition: none !important;
+  }
+}

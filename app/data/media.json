@@ -1,0 +1,759 @@
+{
+  "photos": [
+    {
+      "slug": "cake-besties",
+      "category": "squad",
+      "caption": "Cake tastes better with your people.",
+      "alt": "Three friends sharing a warm smile behind a birthday cake at a bright cafe.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAACwBQCdASoYABIAPvVsrlEqpaQiqAqpUB6JQBjk3RnAQietYHgqyX9gV1dSQd6/kA2932QYIAAA/OQat3BWeg05U++ELozyQxdPo/XmH0tUNpUF9MzkP5FfrjiLBQIADB4j6oVg+VnM7eGO3yf8R9dmBoJ+vt66ysTm8xknw45q6LLRuGTuMta9gc1YGUy6c9ghwIDi3L6DCj8w/fSv8hcfhrbq90AFAqxUXZegCGmkhGiXsqffkk5G7lMux3cb0RqFp/GZZDcdyT4x5lyZ8JVyIAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/cake-besties-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/cake-besties-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/cake-besties-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "grad-trio",
+      "category": "big-days",
+      "caption": "Caps off to the graduate!",
+      "alt": "Three graduates in royal blue and white gowns smiling together on graduation day.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4IEABAACQBgCdASoYACAAPvVoq04qpiQiMAgBUB6JbACdMuu3cWjo3BIBrbTtNYrK852PINCmJZL6LlJIwjrDcC+wAPzrXcLzuFNoRiIRKDB9Vi2P4z2ync6paknGtXsyyWuuFc08geuuGl14DhEGoq+RST3wZroE/dlDlL9vzNj0qFlsX2vuISTjevR14Kg0XejR9vkHirhCo9YyZVgv3sRWVMewfsbaZ5Fkwaadd0qGnJk+bbe31HEl9i+0r7xsC6e0PwtW1JjcxgQLXMWpUxCk5hPFzdBxdo/mqJnNzRO1l3MP5NdHfdVuXNdhcSUd9t5+gh1SnH+7BBtxGh4X58YjjGnL6a3szzVtNrRh6MX/4gCSPM6aZ7XqLqctQ4HvQKqFms57cZEb0/9dONSxqHVVROa7+L/Qe7NqejtOEkV4gwgAAA==",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/grad-trio-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/grad-trio-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/grad-trio-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "globe-girls",
+      "category": "squad",
+      "caption": "Golden hour with the girls.",
+      "alt": "Three friends in colourful outfits smiling and posing in front of a glowing globe backdrop.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAACQBgCdASoYACAAPvVkqk4qpaOiMAgBUB6JQBZ0JAVIHu6OI2W0fNachgausqrdRY9rfe5YowL6rUMA/4IAAPkHb8k6MG4ItmU7U1M2hNGgrORNSBiZEg5tbPD+CLrS9mZLQYkS+D77BZ+RfUxiVy/Q9bVx/GGKxnsml9fj8bvC3AsC29RhRKWYd7LcjzPC1mAbnQEY65Ulc4Sz/JQtJ3MsF3en5oNb0eiG69TfaEeySZXn3HGnu8QDyhdWgnOuPBM4UuPaWaQiWCBPIJTBU0t6opqG9eLtT4PzQ+aOwKEDEf+VX1gNR2xcGqb14fDQkWGh+iZ8BKLitASDluFN7zqoJuAWN+PYvfE4EuR9AAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/globe-girls-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/globe-girls-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/globe-girls-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "squad-goals",
+      "category": "squad",
+      "caption": "The whole squad, one frame.",
+      "alt": "A big group of friends posing together in front of a painted globe wall.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAAAQBgCdASoYABIAPvVurlGqpiQiqAqpUB6JYwC+eva41/AVIHu3I2aApNYtP3WMtQ300Cw3UnRnVWAA/usnTtVxPmctc5M0dnQX+oug/hNyu5EAFLzOJWqyBtZczsnoXGcGHpPeXdqcGgZCZqkmxD8muqo09k5Dz8D8BzI6yFPUNaX/FN9Zh5Jl/y3zltnbcnQBORm8yfAI8sKLRZAWAHsxtNl0hLEBU4RfhVpmAV+3T5JqIKA6oJdDTwGv0lEAQWn4fkzNaqEneKUxB8FBZcITsAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/squad-goals-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/squad-goals-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/squad-goals-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mirror-selfie",
+      "category": "candid",
+      "caption": "Mirror, mirror, best day ever.",
+      "alt": "A playful mirror selfie of friends squeezed together during a day out.",
+      "width": 1008,
+      "height": 1792,
+      "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAABQBwCdASoYACsAPvVurlGqpiQipWzJUB6JbACdMyrEuECY7ktre7pof8+PXQcOBcubuOwV3tiRKWW1hZqWEAl1AGDAAOFaVNkRLDQl9zsSdfTycx+6NBZ4q0YyFhZNvuzGCAi5LSnuxOPavKePir3j9ld+Y5M//6vLcKYKV5dTDxhxR02tKeYEo4P1WNrco0u6me1L5v5/moDuxTJaVCVFuYT695mNnSlcMHNC09ZyT3TgsUc5czy8al5dhMvkXhzi2ez1FsKFvZbjalITGneWH440ang1whxggWVManr4DYn2Ihm5hw92MruwPu737ljd1RaYTXt+KW/aMaihfiDskyjihrklyenoKdCR+znQikJj717an7/qem/2k5sB5fv1bHb9f8WAAAAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 853,
+          "url": "/media/photos/mirror-selfie-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1707,
+          "url": "/media/photos/mirror-selfie-960.webp"
+        },
+        {
+          "width": 1008,
+          "height": 1792,
+          "url": "/media/photos/mirror-selfie-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "grad-handshake",
+      "category": "big-days",
+      "caption": "That congratulatory handshake.",
+      "alt": "A graduate in a blush hijab and brown abaya laughing through a handshake with a young man in a suit.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAACwBgCdASoYACAAPvVmrVCqpSQisBgIAVAeiWYAvmhye/jjrTAlWfeeQ91gTKe9R+EzT6r+7TapsnkJq78YAAD9RxW5HcwnVxkED/Of6dEpWBEyADirwcVBhV6o4RDSZBbU4jcXNCi+irT2LBEsnZ952zZLjHPicu/CiFA7wMCmWvGvbnPcyIB9mGmAfwbM+C4pbCk6cZnRp4M4KFm95HP4uNNy70MbvM9Yb71iTf31AoXGQjsWpPvzWYM3Ydahds15wA/ZSqS/GKxFJm35FuLFu8Jwx/w2sj4kQJOHSqCr1VuCGKhOknZdknMmr7bV/+mo2FZxzDuKovHqr1ay3kpvko/mRxUv931uG405Hj3oxVfQdn++dE4FWAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/grad-handshake-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/grad-handshake-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/grad-handshake-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "cake-laughs",
+      "category": "squad",
+      "caption": "Laughing until our cheeks hurt.",
+      "alt": "Three friends laughing joyfully at a cafe table with a cake and a bright orange gift box.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAABwBQCdASoYABIAPvVysVMqpqSiqAgBUB6JQBWAO4FwWGO4Ef9EVqYWSWerbEH2PMzIxw0AAP5+JSl0aod/GY2s90SNo1gxN3/fxPuEBpk+FPdeqibu6f5xocDjZ6Y0IJFo0PzvlF2AKT/mKauCZ7qv/HdSSZomZRcKSlB8Uxrk4YUbF8Y5LEybxKqnX+YILFkSvXXOrXClnF/R7tdeOHP8r6Wfit7IRUIsncAfbdMcXOm/bJMKVcyTeap3fMDrsdn696JDSTEMTfsC1IP6+605O0tGZaqiqZflk8RP9TmWiE5Dxa7sNb4FOFjhaygA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/cake-laughs-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/cake-laughs-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/cake-laughs-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "globe-lean",
+      "category": "squad",
+      "caption": "Leaning in for the good stuff.",
+      "alt": "Four friends leaning together and smiling in front of a colourful globe mural.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADwBQCdASoYABIAPvVwrFGqpiOiqAqpUB6JQBWHf/pvmUMG85kTJwRSIdTvJ2YGtK72FBeirzpIAAD+rKt/F6Q7tTt4+lUwCA2CXNm9yvL69SiApMYzIdCrlBbUU8Y5hN1eJR/jdqz21aXJZuQyOISo9BdvifI7vh4kzfX9/tn9bkKnGEedaj64AwjDknkg+hUZogYjNfKiG0vJxCiXmkwZom/nwT4kYoQvHZv4R8z55zlIPwpHf/H0ZFG1idFInjXIpgTtgx0exCmO+6PF0YWlgDOA5YuT4Dr4tLwAAAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/globe-lean-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/globe-lean-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/globe-lean-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "surprise-selfie",
+      "category": "squad",
+      "caption": "Surprises look good on you.",
+      "alt": "A group of friends taking a lively selfie in a hallway while holding a gift box.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAADwBQCdASoYABIAPvVsrlEqpaQiqAqpUB6JZgCdMuuw7RmHk3IaEtpj8JsMNptc6J7+/K2A4uLzQAD+3tt9ENMqzLOkHuBlwKs4EzQyjxCbC6bMZfImYjnA4TnpSdtVlaNjfPItDE/CRgxrBohbkv+aK4trxUIPtfZdTlgOvyAyeccUx2OK8gRTR7+D0YlW1T+SCi/QayWkNhVcG5gag8TULymm013wfHFrKuqfAxQYmAUrDYnQ6+UKag6kdsK6ACUbf5EA6TO7+StebR3CGst54G0EAAAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/surprise-selfie-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/surprise-selfie-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/surprise-selfie-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "grad-playful",
+      "category": "big-days",
+      "caption": "Scholars and smiles.",
+      "alt": "Three graduates in blue and white gowns sharing a playful laugh outdoors.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABwBgCdASoYACAAPvVmrVCqpSQisBgIAVAeiWwAtRqDMZ2FbWAo/wbCXD1L/xTOuaJss5FUa8OYWwa6CpAA/pNiM0BkpMrtJUvthkCyznYBq5aynvPu1FKrdEO/deYYh8tvFEfwKQhvF6YXc7A9ksXqDDJO0bTkFC/V9A/FVsVFGvVxsvgofjXedfB7c5Be8ni4aUWyq9xTyEkX92UMVDA8Rop49M5lG/ljv7SMy/SblZps//mA9fm2BwEvO4o4SMZcqbdJxyqtpKXZdVRJjZ0uUTDAka30KtDroUYL2FzGmAuxB+mpaS1XUbS5MBC9M2QOmcMmRg/8x7vvulAN5UAYIdnudL9gPDWicMjK/IPdF6h+BqdASPMzGK15+yfK9y4BNQ+UWiP4GdNUTuAAAA==",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/grad-playful-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/grad-playful-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/grad-playful-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "globe-trio",
+      "category": "squad",
+      "caption": "Three of a kind.",
+      "alt": "Three friends posing close together in front of a globe backdrop, all smiles.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAABQBQCdASoYACAAPvVoq04qpiQiMAgBUB6JYgCvDYyAi/t6c+5M+kZtrJeCuc2+GgWkMoAA/p7tVHZTK5snmovSkeG/E1o/S/6j3P11MfR/K7MkvxGdDB1mHbvDFYFmgZTr6vie44gWjiyZX3Wfs4UZpIwdr99dpvy2pp9DVSs303YPXFubwVgSg6FFPXK2dPiSWyH56M4O4BzA1jQlt1iVngFMQTZgd3cEBgj3nAwdlu4rimn4q6h2ReHsTIkkD+MKjbA8gh/pjQ2DMPYQoseA2MqHp0NmjRb4hxTGrbiwYGTaYTz4lOxZkBpMhT3qh/K/0OJ4CbutBHN81m/t17WgAAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/globe-trio-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/globe-trio-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/globe-trio-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "squad-outside",
+      "category": "squad",
+      "caption": "Outside plans, inside jokes.",
+      "alt": "A group of friends huddled together outdoors in front of the globe wall.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAADQBQCdASoYACAAPu1ipE4ppaMiMAwBMB2JYgDImYuks4+1+sdi25fCXabz+WOISW4TwblP7znAAP7e7KJrKxMqN06xVPIZ6qA9BGndQgXJSZGSTv01koXMa4qhhgJBseXd4M40I9+CQxgQ85GL/M6oylT/VMA35ELw3KfTM8mKkEpxweQjleXvH8CZnqpGBNVcHVozUSrOI2HOMPj83p/3WrbFpsp5+zsY0YTA3JelR77inx7S+NCWwGjxsJ/NDPZE8/eNnco86mnSsyegyEtomf/HmUFuxkmvkVJHC0o7kqzJ7xxvvVB7XXJ+79Wbd5WtZBfG18jQhBFX75eENCqsIjwRIjDbfjyVhn7Mg+0slo5ToAb03a9DcU6c4dtD6xsHB3zWSQAAAA==",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/squad-outside-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/squad-outside-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/squad-outside-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "globe-four",
+      "category": "squad",
+      "caption": "A little chaos, a lot of love.",
+      "alt": "Four friends leaning into the camera with playful expressions in front of the globe wall.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBACdASoYABIAPvVwrFGqpiOiqAqpUB6JZQCzgYxOXbf+FkRUf20SNCOCx5KUC4AA/k7GFhyp2jbr7c5/kF8NiEZjqF+USiNUbSrcrbN+UkJvxCRUQSC/tcMyI2xid2Hw3yrEGfcs1Oq9mfA17EvgvwZc+ipRkGxh4emCcBQvHXId6oWQQP7AZ5voVXQq2u6ZYhke3gdikYzx2siEDfZjx4u66OWIMsZKWi9phZQlV6p6lDGBCFR71g9prtiZru+nWYCAxAyta2KLEp0PAAAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/globe-four-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/globe-four-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/globe-four-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "pose-queen",
+      "category": "candid",
+      "caption": "Strike a pose!",
+      "alt": "A woman in a blush hijab and flowing brown abaya sharing a playful pose with a friend.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAACwBQCdASoYACAAPvVmq04qpaQiMAgBUB6JYgC7My/lvhh0EsJ0QgdiTdVniENlNgUEu+cSzAAA/peajZAEjMr+xagL50skfIYyisKsQLM+FmasLTZ8/Sw8Ic9s9q9LHc4/2Li5ryxx0Nol6HkSrEN4OnevAnCljoz9x2FVhBdv1E2+hD/9Ui+BIuC9rXlI8nFOtRWtjW10ADquMZOZqYsxBE10PFuPVF3iI9fcQPET7dOh3h7a4Q+WECUwzuTphOm8eEpwDJAZrBOvTnyMhqXfwbHI8c5J0l/MqnPFKVvEMOhFJD84OT6nstJVbmjqa0pHO1Dy+NG23lRT3sT4Q4tXgUPny8gFQ3lyoAAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/pose-queen-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/pose-queen-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/pose-queen-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "framed-friends",
+      "category": "squad",
+      "caption": "Framed by friendship.",
+      "alt": "Five friends standing arm in arm in front of a modern building on a bright day.",
+      "width": 1024,
+      "height": 768,
+      "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAADwBQCdASoYABIAPvVurlGqpiQiqAqpUB6JaAC2+oMksb+Kli3jDMipHT36Y1qQRHJSFtC0T2FAAAD+t6kiTgE2jJF412uDwv3LEFnhMbBoA1sgv2NE6RXHd7nd0lFvB/cVXpVHhgw8b0Lxr7iBuG6fkG+f5Rd5NAR+S9VFxq+m5u31OJcSjRdyKVfrK+R3ZLTfTheMORub7zdGhaT3sFNO7HARoswLZzs/xxC5k0awg6Eg8p+8JTtmVZiAdJsL2tQpMEfGqSnRjkf0/rcSuYN4ucd/AZ5WsJB8YY9HeDm7hfdPhjMeVQAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/framed-friends-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/framed-friends-960.webp"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "url": "/media/photos/framed-friends-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "handshake-laugh",
+      "category": "candid",
+      "caption": "Pure, unfiltered celebration.",
+      "alt": "A woman in a blush hijab shaking hands with a smiling young man in a sharp suit.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAACQBQCdASoYACAAPvVqq04qpiQiMAgBUB6JZgC7IOZqQPd6S39AJEqvadWrt8wXMtGq6Ho5MAD9vu0rDDWOEKYiTnkNJABkfmVrw/Qs0L4n+pnv9fxiO3DallVOihhAMcB9xtO5X4M0mOpGDA/SOKzi0LM+7Ve0ynktdWydbElhW2QUVuZ8xt/1rvOowOJtu5NnKHbkiPXpmgEF6PGV7crivOxXkd31+2+JgPgs2U54r6o6pQYKMT+15Ed3RA49ji1pe87iskLHcEsQ7VW0IQSz8nNyGMa0IEcTF1V41ydpx9120mrxyusDaK6+YCgrq6OnJm1VW+z9k/LOf5AheK36CKPbL9bvckEH0Zmkj1dxHHQEoQLTlXTuHbdcAAAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/handshake-laugh-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/handshake-laugh-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/handshake-laugh-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "grad-classic",
+      "category": "big-days",
+      "caption": "A milestone worth framing.",
+      "alt": "Graduates in vivid blue and white gowns posing confidently for a graduation portrait.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAAAQBgCdASoYACAAPvVkqU4qpaOiMAgBUB6JbACdMuJAFYAhwQimtYQMadD7P+1j2NyYxmAUfqKk9wAA/uqOklTVg0iCAZGMx2skSPfWb8ZxIVPpl4+Syq822CSe6t7rwTfIggi9HbUlJlU9rhL2E5rNMfapwSJ6PyQbKnovWlHMoM2xmH209rNYOTUv+1daO01u1kFUPEJGlSlZodz+w3u79Ciwr85Uxw65/30i+MXaimWPs6A2bz0iBHEbFNQJBJUP8DJ0O222na+2A0IPpXTsjNIYjcBvs3aLqW9s5EWb7WtsNmvrC+5X1hoISWj6v8tRvi80lJcppuhERY1Z3s0v5cbCKbIzZ3biIEBq1+WbVZttvDmIrP6eyt/C67hs6y8q/4fjSMF7O9y3tQfok+Iflts0JFsL35/4wkiC9ze760DP4M6+6KOAAAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/grad-classic-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/grad-classic-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/grad-classic-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "globe-crew",
+      "category": "squad",
+      "caption": "A group chat come to life.",
+      "alt": "A large group of friends posing shoulder to shoulder in front of a globe backdrop.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAADQBACdASoYABIAPvVurVGqpiQiqAqpUB6JZQDA3YyyNic39UpJ+qsWi1qx2D1AoAD+56DVggiDZ7ZsnXL1uFrcMHl+ftZ5axd8PFC8N3f9i/9ldSVfeUk0TgQdntGqlU5xr+6Fdz8OjRiyQiuqaw41y1Ic3bJ13abRapuJBgvvBOfZcITTZylPe5NFxs2fCM8tUgBdixa4AzHbA6A594i4/b1bahJesuj3BJmNnmeDbIssyPftf6BtGFiI84SbHAB/lAVIAAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/globe-crew-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/globe-crew-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/globe-crew-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "cafe-candid",
+      "category": "squad",
+      "caption": "Candid, joyful, unmistakably us.",
+      "alt": "Three friends in colourful hijabs laughing candidly at a cafe table with cake and a gift box.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACQBQCdASoYABIAPvVurVGqpiQiqAqpUB6JQBbca/ibA91A9e2K/6awtlMWq7eb9yDnIohyAAD+pmeKCQrcaCizSNYo7O/MocPgNVbb4sNVVqblnuVumvHW1aP25lExw+od+gFe92PZvoEXNlTCPuPeQZ2V1n8AECGoPj9CfK+Yr9iko57LygpTTcPPmYTZUQ4D1zHSKc5Ion596tnoooDqr1tu0mVX20zhWkHcCVVyafASoYQobR/u9ta5WWbTMUZG6YtLSrTOfSATg4zyk9ptdGGBvR3EtHGrkrUQX9jHUkzgwSaQmbK0yGgAAA==",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/cafe-candid-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/cafe-candid-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/cafe-candid-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "grad-family",
+      "category": "big-days",
+      "caption": "Proud faces, full hearts.",
+      "alt": "A graduate in a blue gown posing with two beaming family members.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAAAQBgCdASoYACAAPvVoq04qpiQiMAgBUB6JZgCdMoMnSn/UoDvXCso2/33Bj2Wl1Z+vbkTda1GCMAAA5CR43Q3djPdq78ieJ4L3RbcxshDWbzhwCIi7tqjeOjkoE4wFvabpcDvfw8O+VzhlP2VM0YYFZ9kHb43TyxWRkrROglS7XZioffhBQwQUKrQzf8UkyJZEeX5EUEaq7mbPBbnVfD09Ud2h5ReE8Kc4eR4f5DKMskLho2pC07o4WejztwdzfMdVT4lEdZr73OSk/eGKnaH/odOadGLD2GgI2Xj9dtXwY1CmwBP5YZe85mH79NzzMc1o26JGe5bgcFCzwG2ahTay/tSxh6CcXAg9LEBTnYB1gvgNneOecgAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/grad-family-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/grad-family-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/grad-family-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "cake-sweet",
+      "category": "squad",
+      "caption": "Sweet moments, sweeter company.",
+      "alt": "Three friends sitting close with a birthday cake at a cafe.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAAAwBQCdASoYABIAPvVsrVGqpaQiqAqpUB6JYgC3uYyKW/55Kdf+G0OQPSmxG9AN0PgOAAD434x+uuC5U6nUEdyd1w3AgOTVATzg5AjXEJBzGa53MC6KimQAc2cvk5l/3nCnaqvLWjdP5LEJbIUyzvgPFpPY1IqakJUXarlYLCkfIECVb7ARjRDFDgi7H0wr8LvcgQf5LDkNQfaDXW8hjbZ5B9gUIUqrpD5TJziE8JBqxx4yKG3ERYLSPXdFvmV8zXyCWzOLXZSL1CLisf26byvsAAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/cake-sweet-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/cake-sweet-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/cake-sweet-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "globe-hug",
+      "category": "squad",
+      "caption": "So many reasons to smile.",
+      "alt": "A large group of friends standing closely together in front of the globe wall.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAADQBgCdASoYACAAPvVmrFCqpSQisBgIAVAeiUAW33Hk4DSBM/kngbI6U+cH2LiejYMNUXyNWoB/siXtz+oA0pgA/t+ElTl+fYZiUnrrRNQurfQlAIzO5I3px28VqV0U2drncH8AiWuRzrdaXLz/1BoxS2NC1Ao9KxMDPkkx7Oak+JwcTrdgnY4nSreFYAcVb20sfuxr6qUYxzKrYB6F+NksAZTPwnYI6Khxma9oGo6KTfwIQz7s9sX0/uOyWkG/fVH9xZ8JHppNGSaf1kAuAkYSh/OiM/Wj2WAqvUhxysmEE36Gwu5qdhEoueim6rHxVUWnOYn4L98pd7GdFVAbYSlOIS0JPZmSppfNQD6s9WWRONf0eJwW9F0LirB/VNJmJPG9QAAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/globe-hug-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/globe-hug-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/globe-hug-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "hallway-selfie",
+      "category": "candid",
+      "caption": "Gift in hand, friends in frame.",
+      "alt": "A cheerful group selfie in a hallway, with friends making playful faces around a gift box.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwBQCdASoYABIAPvVwrVGqpiQiqAqpUB6JaACdL47KgO+YQtawIOHkW35KqnB8McKgorG46cAA/t7azh1VozTLq26cE2orRKlI+YOYerVC7IcjI4a6Q/PTgka+Y0rUFH36782KEGav90RDOlpc5yUoSK1eflqZHHFAefoLHVBM+51CbKjQIbAvaXx+zAN0xoaeeIwHUPK+aLLJwBJ/XyQkPG7h2AXtDpc1oqEcckVIF4OZ6xveUu1vUQgA+6S1rPrIBbjlM8DSg905pfGL2qsgXLvtVVzgKLYT6+14ryfrPJ9AAAA=",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/hallway-selfie-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/hallway-selfie-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/hallway-selfie-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "close-knit",
+      "category": "squad",
+      "caption": "Close together, always.",
+      "alt": "Friends squeezing in for a close, happy group photo in front of the globe backdrop.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAACwBgCdASoYACAAPvVmq04qpaQiMAgBUB6JQBZwtQYwIAo19kIQynLPtHUV+lC5jx99hl/FRBJDwp/C5pBGQAD9/QSAjQXD7N1ZsihflzBG8Jr6QhMalfWK1xEtfSlJhklz7c5r0XXEOJugKdF3VkQu9ee5HscokJ4L9tn4eLwb4IlRiOzraMM27SgE5BIejNY4i6ks8Ej/zNrMkSfpRMboV2VvvFzGd5DFWfKczpKVJ+K2pPnMy5pdZikYzb5M4t3/7XJCQa+fMyreZr4o5H7uYO2zeZcE7aHgMw+3LvH7sa8IrFZkvXRdh+vpqZET+Uvlz/HWQqaT9kkw3tThHNIDHtnowNQEJ9345+AA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/close-knit-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/close-knit-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/close-knit-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "grad-elegant",
+      "category": "big-days",
+      "caption": "Elegance with a side of joy.",
+      "alt": "A woman in a blush hijab and brown abaya standing beside a friend in a dark suit, both smiling.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAADQBQCdASoYACAAPvVssVCqpaSiqAqpUB6JQBYdzYDrbjs2tBvsAiMADjvT2Pf1NVRRCgqOLhgAAPjkwKAgk5Jj/JQkwwlhh+nrmzZjIwHbI/nD87CcMnaTiZHzcgISvY37rwXUpXIn/WAhnHTNyeGp7XzMZHfgdSia8xsT+RVZ/U5q5WeT2f5zirXmjxl/XxpUTxiCnS6oTUq/W0OozRn2+Ezm0dFRMDZJB5wnVOxLVj3NGybkX1bkaFo54YIai3snOkWeV68wvUCaGZXoqySA+a7GrB3gjc3NA9qvv5G9Rga1QhgysXW+GQpzdFafKMY4Dyv5HjCUih6rUgqTXMh8syor6rexT6g7fdMmeQ1Dtay0RAZPxv41AAFe+bwh+YkxgQAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/grad-elegant-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/grad-elegant-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/grad-elegant-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "globe-everyone",
+      "category": "squad",
+      "caption": "The more, the merrier.",
+      "alt": "A cheerful group of friends posing together in front of a globe mural with yellow accents.",
+      "width": 1600,
+      "height": 1200,
+      "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAACQBQCdASoYABIAPvVwrVGqpiQiqAqpUB6JYwC7IVygvAlDgj/eKosfMeZrTOHecepwus7vYAD+7VyDD/AZgizHCy4nj5lWfxkEfJK7ugHaSz863qkgCs96+cCU6wS4YHiXc19KCVCm3or6Nr0xwh+HlW+yVXW0GztYwvfQZ5NdZ6ywk1VyaKzbmA3Sc8cn8fEiwAUZPWtqViCrm/3WXSoP6R3aSD07AZdMh9SMhC5iJFqkAQtmIq7kdAdaKts1Xj7/Tkqk/ZJVa0e9E8QivpztEmWjZvvHO0/nYUlITnJ3FFPPZ4oh3sAA",
+      "sources": [
+        {
+          "width": 480,
+          "height": 360,
+          "url": "/media/photos/globe-everyone-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "url": "/media/photos/globe-everyone-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "url": "/media/photos/globe-everyone-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "grad-cheers",
+      "category": "big-days",
+      "caption": "Moments worth celebrating.",
+      "alt": "A woman in a blush hijab and a young man in a suit smiling during a celebratory handshake.",
+      "width": 1600,
+      "height": 2133,
+      "lqip": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAABQBgCdASoYACAAPvVkrlCqpSQisBgIAVAeiWIAuyEgXAETuGJo28OGOjWndm+V5IhbI6Oy5PGiZoUmgAD7yys6CAWXF2xAxEdtQg6UuKTXE7uHlXCfYB1MrQQ49og0GV6LdGfWymeUHUKFkqu3yOpYBkWVvzxvcxvrIOnvZ98p9sMR8zCY48PMIjou5iM/INSCCn0WbyK7t/LV/T5gHU/j27C681BT2CtHe5xdyp+hphdjvUFhXh9o8fMes1qI5/QIBpTFgZujpbJyqpDLeJCPQhlGeGmmxbAl1/ia0OT1+JuAQd4D+UgkAQlZ0fue3mQefX3DCvrw2NFxai1YarEULihH7GAmMfiD+qpfphpNfvNqgZXLNc8H8UUHa7mZPeH9n+A3q4yAAA==",
+      "sources": [
+        {
+          "width": 480,
+          "height": 640,
+          "url": "/media/photos/grad-cheers-480.webp"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "url": "/media/photos/grad-cheers-960.webp"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "url": "/media/photos/grad-cheers-1600.webp"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "slug": "golden-hour",
+      "title": "Golden Hour, Full Hearts",
+      "subtitle": "The squad, the globe, and a whole lot of joy.",
+      "duration": 15.87,
+      "durationLabel": "0:16",
+      "width": 540,
+      "height": 960,
+      "lqip": "data:image/webp;base64,UklGRsABAABXRUJQVlA4ILQBAAAwCACdASoYACsAPvVurlEqpiQiqqgBUB6JZACdM0976rTPorhumDaAD8QoGFxRo2ZaAl0rVrJEomPsu+skwSbn9K0c5ovAXc7+AAD+k6ZdukzCJQoIvPHD8AZiBVkSFd4RAGkN4rXXBLs5mI5W/IOUHNekOjyVIl98onG7jMeoPdaYGYAowiGFD91NohIAV9PLsWJlGU5a1BfFtCasFGflk93+hAQ72g/phDpWI+/lGF31SbeZvLlECq3GyRD2W5siiDmlmyR+CqcpYKnIrdohvrRLbYJd5NZKdDIv3rnnHk2IrUo437ekpXhH2ngzovILqWC/1X1cHXNcEReVt19BZooBaOjsj5PQw3ivcOAkS/BFjx0Lyx/CQvEphC5+ZQitZ4Tm7pel7XX2fN4BORI/2AE/rZT4BdUM7kqSW4q4kMSF5RBn0sVvR9xc2Cn8eBIt1XY/MZ4X5lKyafUpA4HceiEou4KwZf9FroTZGXNbZTE5aUROA/5v/LeqNu/qIA/1wkl8FYoZimEM8Ib3lsYwik90TS3DwpDIstzqyQN1nKLNVh6Px9tcjqoxcv3rsw++NAAA",
+      "posterSources": [
+        {
+          "width": 480,
+          "height": 853,
+          "url": "/media/posters/golden-hour-480.webp"
+        },
+        {
+          "width": 540,
+          "height": 960,
+          "url": "/media/posters/golden-hour-960.webp"
+        }
+      ],
+      "src": "/media/videos/golden-hour.mp4"
+    },
+    {
+      "slug": "twirl-and-shine",
+      "title": "Twirl & Shine",
+      "subtitle": "A little spin, a lot of grace, all main-character energy.",
+      "duration": 26.77,
+      "durationLabel": "0:27",
+      "width": 540,
+      "height": 960,
+      "lqip": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAACQBwCdASoYACsAPvVuqVEqpiOiqrgMAVAeiWMAzJmy8adS1tCDGMPo8THYtmAKa0mjxrzsTeD3SV40teaVFiUtjIC54AAA/vHJ/Tgv/Zl9OlUvlxSjphbZm3YRugfGrc0Uro2/hragkmuUQ1lrvUhNaw2OGCF6Pwkn82GHdnp4IB+zfHUZvGxpapNMDBTzGcHmHayLGubsDVPCciMhQhTFUID8Zsq3VwbB0OCc8bulofonT0AylGXzBaFpXIUzdTss+4pPs6T8lqUzqE+CUJi7/WStb780vX48l2TcpnnpBrBqpgtE68f7hek36INrwY3Iikln6UGTYS3GT7yIlug9I+8AmHcGi391iiKH3IwJZa6PKTH5i+FLdw//sittUoGcI+znCSYa1V5tzUzOjiDeQ3MhqgMv9fsHkN1IrhvjJILwxtiJJ2OuFyL5v3pQAAA=",
+      "posterSources": [
+        {
+          "width": 480,
+          "height": 853,
+          "url": "/media/posters/twirl-and-shine-480.webp"
+        },
+        {
+          "width": 540,
+          "height": 960,
+          "url": "/media/posters/twirl-and-shine-960.webp"
+        }
+      ],
+      "src": "/media/videos/twirl-and-shine.mp4"
+    }
+  ],
+  "hero": {
+    "main": "globe-girls",
+    "secondary": "cake-besties",
+    "tertiary": "grad-playful"
+  }
+}

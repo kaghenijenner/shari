@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sharifa's Birthday
 
-## Getting Started
+A candle-lit, mobile-first birthday celebration from Maxim for Sharifa on **December 24** — built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4. No animation or audio libraries: all motion, confetti, and sound effects are hand-built.
 
-First, run the development server:
+## The experience
+
+- **Gift-opening intro** with a confetti pop and original music-box soundtrack.
+- **Hero** with a live countdown to December 24 (East Africa Time, UTC+3) and a floating photo collage.
+- **Memory lane** — 27 curated photos with mood filters, lazy “reveal more” loading, and a keyboard- and swipe-friendly lightbox.
+- **Film reel** — two portrait films with custom posters, progress bars, and automatic music ducking.
+- **Make a wish** — an interactive cake with three candles to blow out, smoke wisps, confetti, and a relight option.
+- **A letter for you** — a wax-sealed envelope that opens into a personal note.
+- **Extras** — music toggle, mobile dock, desktop navigation, scroll progress, sparkle pointer trail, share/replay actions, reduced-motion support, and a social share image.
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
+bun install
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+bun run lint      # ESLint
+bun run build     # production build
+bun run start     # serve the production build
+bun run media     # rebuild optimized photos, posters, and films from public/images + public/videos
+bun run music     # re-synthesize public/sounds/birthday-dreams.mp3 (needs numpy + ffmpeg)
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`bun run media` reads the original files in `public/images/` and `public/videos/` without changing them, and writes browser-friendly derivatives to `public/media/` plus `app/data/media.json`. Pick different photos, captions, or videos in `scripts/prepare_media.py`.
 
-## Learn More
+## Where things live
 
-To learn more about Next.js, take a look at the following resources:
+| What | Where |
+| --- | --- |
+| Page composition | `app/page.tsx`, `app/components/BirthdayExperience.tsx` |
+| Sections | `app/components/` (`Hero`, `Gallery`, `VideoReel`, `WishCake`, `Letter`, `SiteFooter`, `Intro`, `Chrome`) |
+| Styles | `app/globals.css` + `app/styles/*.css` |
+| Copy, captions, filters | `app/components/*`, `scripts/prepare_media.py`, `app/data/media.json` |
+| Optimized media | `public/media/` (generated) |
+| Soundtrack and SFX | `public/sounds/birthday-dreams.mp3`, `app/lib/sfx.ts`, `app/lib/celebrate.ts` |
+| Fonts | `app/fonts/` (self-hosted Playfair Display, Manrope, Great Vibes) |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploying
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Set `NEXT_PUBLIC_SITE_URL` to the public site origin at build time so canonical and social-share URLs resolve to your domain:
 
-## Deploy on Vercel
+```bash
+NEXT_PUBLIC_SITE_URL=https://your-domain.example bun run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The soundtrack in `public/sounds/` is synthesized from scratch by `scripts/make_music.py`; no third-party recordings are used. All original photos and videos remain in `public/images/` and `public/videos/`.

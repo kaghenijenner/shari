@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "media": "python3 scripts/prepare_media.py",
+    "music": "python3 scripts/make_music.py"
   },
   "dependencies": {
     "next": "16.5.3",
