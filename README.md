@@ -1,16 +1,16 @@
 # Sharifa's Birthday
 
-A candle-lit, mobile-first birthday celebration from Maxim for Sharifa on **December 24** — built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4. No animation or audio libraries: all motion, confetti, and sound effects are hand-built.
+A candle-lit, mobile-first birthday celebration from Maxim for Sharifa on **December 24**, built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4. No animation or audio libraries: all motion, confetti, and sound effects are hand-built.
 
 ## The experience
 
 - **Gift-opening intro** with a confetti pop and original music-box soundtrack.
 - **Hero** with a live countdown to December 24 (East Africa Time, UTC+3) and a floating photo collage.
-- **Memory lane** — 27 curated photos with mood filters, lazy “reveal more” loading, and a keyboard- and swipe-friendly lightbox.
-- **Film reel** — two portrait films with custom posters, progress bars, and automatic music ducking.
-- **Make a wish** — an interactive cake with three candles to blow out, smoke wisps, confetti, and a relight option.
-- **A letter for you** — a wax-sealed envelope that opens into a personal note.
-- **Extras** — music toggle, mobile dock, desktop navigation, scroll progress, sparkle pointer trail, share/replay actions, reduced-motion support, and a social share image.
+- **Memory lane**, 27 curated photos with mood filters, lazy “reveal more” loading, and a keyboard- and swipe-friendly lightbox.
+- **Film reel**, two portrait films with custom posters, progress bars, and automatic music ducking.
+- **Make a wish**, an interactive cake with three candles to blow out, smoke wisps, confetti, and a relight option.
+- **A letter for you**, a wax-sealed envelope that opens into a personal note.
+- **Extras**, music toggle, mobile dock, desktop navigation, scroll progress, sparkle pointer trail, share/replay actions, reduced-motion support, and a social share image.
 
 ## Getting started
 
